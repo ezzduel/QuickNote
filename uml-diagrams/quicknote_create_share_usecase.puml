@@ -1,0 +1,44 @@
+@startuml quicknote_create_share_usecase
+left to right direction
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam linetype ortho
+skinparam packageStyle rectangle
+skinparam actorStyle stickman
+skinparam usecase {
+  BackgroundColor #E8F4FB
+  BorderColor #1680B8
+  ArrowColor #253B5A
+}
+skinparam rectangle {
+  BackgroundColor #F8FAFC
+  BorderColor #64748B
+}
+title Прецеденты QuickNote (Вариант 4)
+
+actor "Владелец заметки" as Owner
+actor "Получатель доступа" as Recipient
+actor "Сервер QuickNote" as Server
+
+rectangle "QuickNote" {
+  usecase "Управлять учётной записью (регистрация, вход, выход, блокировка)" as UC_Account
+  usecase "Создать и редактировать заметки" as UC_Notes
+  usecase "Организовать заметки (папки, категории, закрепление, корзина)" as UC_Organize
+  usecase "Найти заметку и экспортировать (PDF / TXT)" as UC_FindExport
+  usecase "Добавить вложение и настроить напоминание" as UC_AttachReminder
+  usecase "Поделиться заметкой и управлять доступом" as UC_Share
+  usecase "Принять приглашение и читать / редактировать заметку" as UC_Access
+  usecase "Синхронизировать заметки и разрешить конфликт версий" as UC_Sync
+}
+
+Owner -- UC_Account
+Owner -- UC_Notes
+Owner -- UC_Organize
+Owner -- UC_FindExport
+Owner -- UC_AttachReminder
+Owner -- UC_Share
+Owner -- UC_Sync
+Recipient -- UC_Access
+Server -- UC_Sync
+@enduml
