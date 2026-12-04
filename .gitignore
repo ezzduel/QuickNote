@@ -1,0 +1,12 @@
+# Временные файлы Microsoft Word
+~$*
+*.tmp
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Настройки редакторов
+.vscode/
+.idea/
