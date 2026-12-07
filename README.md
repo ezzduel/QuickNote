@@ -1,11 +1,11 @@
 # QuickNote — приложение для заметок и органайзер
 
 > **Индивидуальная работа «Планирование создания приложения» · Вариант 4**  
-> CEITI · группа P-2524R · Заболотный Денис · преподаватель: Gairunova Natalia 
+> CEITI · группа P-2524R · Заболотный Денис · преподаватель: Gairunova Natalia
 
 **QuickNote** — учебный проект настольного органайзера заметок. Пользователь может создавать и редактировать заметки, распределять их по папкам («Учёба», «Работа», «Личное»), быстро находить записи через поиск, защищать доступ к личным заметкам паролем и делиться ими по электронной почте.
 
-В репозитории собраны все материалы этапа планирования: отчёт со спецификацией требований SRS, диаграммы UML и интерактивный прототип в Figma.
+В репозитории собраны все материалы этапа планирования: итоговый отчёт со спецификацией требований SRS (в форматах PDF и DOCX), диаграммы UML и интерактивный прототип в Figma.
 
 ---
 
@@ -13,6 +13,7 @@
 
 | Раздел работы | Файл / ссылка | Формат |
 |---|---|---|
+| Итоговый отчёт и спецификация SRS (для просмотра) | [QuickNote_Specification.pdf](specification/QuickNote_Specification.pdf) | PDF |
 | Итоговый отчёт и спецификация SRS (редактируемый) | [QuickNote_Specification.docx](specification/QuickNote_Specification.docx) | DOCX |
 | Диаграмма вариантов использования (Use Case) | [изображение](uml-diagrams/quicknote_create_share_usecase.png) · [исходник PlantUML](uml-diagrams/quicknote_create_share_usecase.puml) | PNG / PUML |
 | Диаграмма активностей (Activity — синхронизация) | [изображение](uml-diagrams/quicknote_cloud_sync_activity.png) · [исходник PlantUML](uml-diagrams/quicknote_cloud_sync_activity.puml) | PNG / PUML |
@@ -62,7 +63,7 @@ git add figma-prototype/
 git commit -m "Добавлен интерактивный прототип интерфейса Figma"
 
 git add specification/
-git commit -m "Добавлен итоговый отчёт и спецификация SRS"
+git commit -m "Добавлен итоговый отчёт и спецификация SRS (PDF и DOCX)"
 
 git branch -M main
 git remote add origin https://github.com/ezzduel/QuickNote.git
